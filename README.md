@@ -116,5 +116,3 @@ Deploys for free on [Render](https://render.com) or [Railway](https://railway.ap
 - Add per-user document namespaces for multi-tenant use
 - Add RAGAS evaluation harness to measure faithfulness/answer relevance
 
-## License
-MIT
